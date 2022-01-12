@@ -5,7 +5,18 @@
 
 - [Next.js × TypeScript × Tailwind CSS × JestとESLint・Prettier設定のBoilterplate紹介](https://qiita.com/hirochan/items/d160208402aec2f1ab0d)
 
-Welcome to the teg-app wiki!
+# Overview
+
+ブログ化するためのネタを以下にまとめます。
+
+## Note
+
+- Vite 環境化でSVGファイルを読み込む方法
+- material UI v5 のテーマ型ファイルの拡張方法
+- contentfulとalgoliaのwebhook連携ネタ
+
+
+
 
 
 ## Reference
