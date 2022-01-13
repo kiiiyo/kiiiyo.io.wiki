@@ -9,3 +9,7 @@
 
 - [Next.js使ったプロジェクトでテストを書く](https://zenn.dev/slowhand/articles/7bfe83207b434d)
 
+### Misc
+
+- [Nextjs テスト実装方法 基本編勉強](https://shinseidaiki.hatenablog.com/entry/2021/11/24/024248)
+
