@@ -8,6 +8,7 @@
 ### Test
 
 - [Next.js使ったプロジェクトでテストを書く](https://zenn.dev/slowhand/articles/7bfe83207b434d)
+- [Next.jsでテストするときのメモ](https://zenn.dev/kenta0313/articles/abffd1c91f90c6)
 
 ### Misc
 
