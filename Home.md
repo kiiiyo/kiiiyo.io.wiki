@@ -5,6 +5,7 @@
 
 - [Next.js × TypeScript × Tailwind CSS × JestとESLint・Prettier設定のBoilterplate紹介](https://qiita.com/hirochan/items/d160208402aec2f1ab0d)
 - [【Next.js】みんな next.confing.js にどんなプラグイン入れてる？](https://zenn.dev/aiji42/articles/1de8f9ea7b8a10)
+- [Heroicons](https://heroicons.com/)
 
 ### Test
 
