@@ -18,6 +18,7 @@
 - [lofiui](https://lofiui.co/)
 - [Meraki UI](merakiui)
 - [kitwind](https://kitwind.io/products/kometa/)
+- [Tailwind CSS Page Creator](https://devdojo.com/tails/app)
 
 ### Icons
 
