@@ -19,6 +19,7 @@
 - [Meraki UI](merakiui)
 - [kitwind](https://kitwind.io/products/kometa/)
 - [Tailwind CSS Page Creator](https://devdojo.com/tails/app)
+- [Tailwind CSS Templates](https://tailwindtemplates.co/)
 
 ### Icons
 
