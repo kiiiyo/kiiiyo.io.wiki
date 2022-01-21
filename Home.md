@@ -17,6 +17,7 @@
 - [wickedtemplates](https://blocks.wickedtemplates.com/)
 - [lofiui](https://lofiui.co/)
 - [Meraki UI](merakiui)
+- [kitwind](https://kitwind.io/products/kometa/)
 
 ### Icons
 
