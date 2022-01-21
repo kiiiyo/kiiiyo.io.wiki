@@ -13,6 +13,10 @@
 
 - [tailwindcomponents](https://tailwindcomponents.com/)
 - [tailblocks](https://tailblocks.cc/)
+- [tailwindtoolbox](https://www.tailwindtoolbox.com/)
+- [wickedtemplates](https://blocks.wickedtemplates.com/)
+- [lofiui](https://lofiui.co/)
+- [Meraki UI](merakiui)
 
 ### Icons
 
